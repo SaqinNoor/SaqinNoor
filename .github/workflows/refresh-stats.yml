@@ -8,7 +8,6 @@ on:
     paths:
       - "tools/refresh_stats.py"
       - "tools/generate_assets.py"
-      - "tools/contributions.json"
       - ".github/workflows/refresh-stats.yml"
 
 permissions:
