@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560" width="1600" height="560" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Saqin Noor — ISC-27 — DEV / LEADER / ACHIEVER</title>
+  <desc id="bannerDesc">Dark brutalist banner. Saqin Noor, ISC-27, student at Ideal School and College, Dhaka, Bangladesh. Identities: 01 DEV — interactive digital experiences; 02 LEADER — role model, setting standards; 03 ACHIEVER — winning is a habit. Open for collaboration.</desc>
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#101010" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CCFF00" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#CCFF00" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#CCFF00" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .m { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'DejaVu Sans Mono',monospace; }
+      .d { font-family: 'Syne','Arial Black','Helvetica Neue',Impact,sans-serif; font-weight: 900; }
+    </style>
+  </defs>
+
+  <!-- base -->
+  <rect width="1600" height="560" fill="#050505"/>
+  <rect width="1600" height="512" fill="url(#grid)"/>
+
+  <!-- registration marks -->
+  <g stroke="#2A2A2A" stroke-width="1.5">
+    <path d="M40 90h16M48 82v16"/>
+    <path d="M1544 90h16M1552 82v16"/>
+  </g>
+
+  <!-- scanline sweep -->
+  <rect x="0" y="-140" width="1600" height="140" fill="url(#scan)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="0 760" dur="6.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- top bar -->
+  <text x="56" y="37" class="m" font-size="22" font-weight="700" letter-spacing="2.4" fill="#E6E6E6">SAQIN.IS-A.DEV<tspan dx="8" fill="#5A5A5A" font-weight="400">/ GITHUB PROFILE</tspan></text>
+  <text x="1524" y="37" text-anchor="end" class="m" font-size="22" font-weight="700" letter-spacing="2.4" fill="#CCFF00">INITIALIZING SYSTEM</text>
+  <rect x="1538" y="19" width="12" height="22" fill="#CCFF00">
+    <animate attributeName="opacity" values="1;0.05;1" dur="1.4s" repeatCount="indefinite"/>
+  </rect>
+  <line x1="0" y1="56" x2="1600" y2="56" stroke="#1E1E1E"/>
+
+  <!-- left: identity tag + name -->
+  <text x="56" y="122" class="m" font-size="24" font-weight="700" letter-spacing="2.2"><tspan fill="#CCFF00">[ 00 ]</tspan><tspan dx="10" fill="#7A7A7A" font-weight="400">— SYSTEM ARCHITECT</tspan></text>
+  <text x="48" y="300" class="d" font-size="190" letter-spacing="-4" fill="#E6E6E6">SAQIN</text>
+  <text x="48" y="486" class="d" font-size="190" letter-spacing="-4" fill="#CCFF00">NOOR</text>
+
+  <!-- right: meta -->
+  <text x="1544" y="238" text-anchor="end" class="d" font-size="108" letter-spacing="1" fill="#CCFF00" fill-opacity="0.07" stroke="#CCFF00" stroke-width="2.4">ISC—27</text>
+  <text x="1544" y="292" text-anchor="end" class="m" font-size="26" letter-spacing="1.5" fill="#E6E6E6">STUDENT @ IDEAL SCHOOL &amp; COLLEGE</text>
+  <text x="1544" y="326" text-anchor="end" class="m" font-size="21" letter-spacing="1.5" fill="#6E6E6E">BATCH 27 · DHAKA, BANGLADESH</text>
+  <line x1="900" y1="354" x2="1544" y2="354" stroke="#262626" stroke-width="2"/>
+  <rect x="1516" y="352" width="28" height="4" fill="#CCFF00"/>
+
+  <!-- three identities -->
+  <g class="m" font-size="24" font-weight="700" fill="#CCFF00">
+    <text x="900" y="398">01</text>
+    <text x="900" y="448">02</text>
+    <text x="900" y="498">03</text>
+  </g>
+  <g class="d" font-size="34" letter-spacing="1" fill="#E6E6E6">
+    <text x="948" y="398">DEV</text>
+    <text x="948" y="448">LEADER</text>
+    <text x="948" y="498">ACHIEVER</text>
+  </g>
+  <g class="m" font-size="19" letter-spacing="1.2" fill="#8E8E8E" text-anchor="end">
+    <text x="1544" y="398">INTERACTIVE DIGITAL EXPERIENCES</text>
+    <text x="1544" y="448">ROLE MODEL. SETTING STANDARDS.</text>
+    <text x="1544" y="498">WINNING IS A HABIT.</text>
+  </g>
+
+  <!-- bottom bar -->
+  <rect x="0" y="512" width="1600" height="48" fill="#0A0A0A"/>
+  <line x1="0" y1="512" x2="1600" y2="512" stroke="#1E1E1E"/>
+  <text x="56" y="543" class="m" font-size="21" font-weight="700" letter-spacing="2" fill="#CCFF00">BASED IN DHK<tspan fill="#6E6E6E" font-weight="400"> · 23.8103°N 90.4125°E</tspan></text>
+  <circle cx="1206" cy="536" r="5" fill="#CCFF00">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1544" y="543" text-anchor="end" class="m" font-size="21" font-weight="700" letter-spacing="2" fill="#E6E6E6">OPEN FOR COLLABORATION</text>
+</svg>

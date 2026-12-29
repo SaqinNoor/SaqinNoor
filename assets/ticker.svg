@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 56" width="1600" height="56" role="img" aria-label="Open for collaboration — Web Dev Champion, 3rd IAIT National IT Fest; INIT 6.0 Web Design Runners-up; Metadata-Fixer; Dev, Leader, Achiever; Dhaka, Bangladesh">
+  <rect width="1600" height="56" fill="#CCFF00"/>
+  <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'DejaVu Sans Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.4" fill="#050505">
+    <text x="0" y="36" textLength="2910" lengthAdjust="spacing">OPEN FOR COLLABORATION ✦ WEB DEV CHAMPION — 3RD IAIT NATIONAL IT FEST ✦ INIT 6.0 — WEB DESIGN RUNNERS-UP ✦ METADATA-FIXER · 20★ ON GITHUB ✦ DEV / LEADER / ACHIEVER ✦ DHAKA, BANGLADESH ✦ </text>
+    <text x="2910" y="36" textLength="2910" lengthAdjust="spacing">OPEN FOR COLLABORATION ✦ WEB DEV CHAMPION — 3RD IAIT NATIONAL IT FEST ✦ INIT 6.0 — WEB DESIGN RUNNERS-UP ✦ METADATA-FIXER · 20★ ON GITHUB ✦ DEV / LEADER / ACHIEVER ✦ DHAKA, BANGLADESH ✦ </text>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-2910 0" dur="30.6s" repeatCount="indefinite"/>
+  </g>
+</svg>
