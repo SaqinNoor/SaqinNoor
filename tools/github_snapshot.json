@@ -1,0 +1,41 @@
+{
+  "login": "SaqinNoor",
+  "captured_on": "2026-12-30",
+  "public_repos": 14,
+  "stars": 30,
+  "since": "2021",
+  "total_contributions": 355,
+  "active_days": 46,
+  "first_day": "2025-12-28",
+  "last_day": "2026-12-30",
+  "languages": [
+    [
+      "HTML",
+      65.1
+    ],
+    [
+      "JavaScript",
+      15.7
+    ],
+    [
+      "CSS",
+      13.4
+    ],
+    [
+      "Python",
+      2.6
+    ],
+    [
+      "Rust",
+      2.4
+    ],
+    [
+      "PLpgSQL",
+      0.7
+    ],
+    [
+      "TypeScript",
+      0.2
+    ]
+  ]
+}

@@ -73,11 +73,11 @@ I build websites with plain HTML, CSS and JavaScript, and use Three.js and GSAP 
 ### // GitHub
 
 <p align="center">
-  <img src="assets/stats.svg" width="49%" alt="GitHub snapshot, December 2026: 14 public repos, 30 stars, 351 contributions in the last 12 months, on GitHub since 2021">
-  <img src="assets/languages.svg" width="49%" alt="Language distribution by code volume: HTML 65.1%, JavaScript 15.7%, CSS 13.4%, Python 2.6%, Rust 2.4%, PLpgSQL 0.7%, TypeScript 0.2%">
+  <img src="assets/stats.svg" width="49%" alt="GitHub snapshot: public repos, stars, contributions in the last 12 months, and the year I joined GitHub">
+  <img src="assets/languages.svg" width="49%" alt="Language distribution by code volume across public repos">
 </p>
 
-<p align="center"><img src="assets/contributions.svg" width="100%" alt="Contribution heatmap for the last 12 months: 351 contributions across 45 active days"></p>
+<p align="center"><img src="assets/contributions.svg" width="100%" alt="Contribution heatmap for the last 12 months"></p>
 
 ## 02 / LEADER
 

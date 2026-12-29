@@ -163,25 +163,35 @@ def build_radar() -> str:
 # --------------------------------------------------------------------------
 # 3. Language volume card: GitHub Linguist bytes, grouped public repos
 # --------------------------------------------------------------------------
-LANGUAGES = [
-    ("HTML", 65.1, "#CCFF00"),
-    ("JavaScript", 15.7, "#EBFF99"),
-    ("CSS", 13.4, "#E6E6E6"),
-    ("Python", 2.6, "#9A9A9A"),
-    ("Rust", 2.4, "#7F9F00"),
-    ("PLpgSQL", 0.7, "#5E5E5E"),
-    ("TypeScript", 0.2, "#3D3D3D"),
-]
+LANGUAGE_COLOURS = ["#CCFF00", "#EBFF99", "#E6E6E6", "#9A9A9A", "#7F9F00", "#5E5E5E", "#3D3D3D"]
+
+
+def load_snapshot() -> dict:
+    path = ROOT / "tools" / "github_snapshot.json"
+    return json.loads(path.read_text())
+
+
+def snapshot_label(captured_on: str) -> str:
+    return captured_on[:7].replace("-", ".")
+
+
+def snapshot_stamp(captured_on: str) -> str:
+    return captured_on.replace("-", ".")
 
 
 def build_languages() -> str:
+    snapshot = load_snapshot()
+    languages = [
+        (name, float(pct), LANGUAGE_COLOURS[i % len(LANGUAGE_COLOURS)])
+        for i, (name, pct) in enumerate(snapshot["languages"])
+    ]
     w, h = 600, 240
     x0, bar_y, bar_h, bar_w_total = 28, 56, 14, 544
     gap = 2
-    usable = bar_w_total - gap * (len(LANGUAGES) - 1)
+    usable = bar_w_total - gap * max(len(languages) - 1, 0)
     segments = []
     cursor = float(x0)
-    for name, pct, color in LANGUAGES:
+    for name, pct, color in languages:
         seg_w = usable * pct / 100.0
         segments.append(
             f'  <rect x="{cursor:.1f}" y="{bar_y}" width="{seg_w:.1f}" height="{bar_h}" fill="{color}"/>'
@@ -189,7 +199,7 @@ def build_languages() -> str:
         cursor += seg_w + gap
 
     legend = []
-    columns = [(28, 292, LANGUAGES[:4]), (306, 570, LANGUAGES[4:])]
+    columns = [(28, 292, languages[:4]), (306, 570, languages[4:])]
     for left, right, items in columns:
         for i, (name, pct, color) in enumerate(items):
             base = 104 + i * 30
@@ -201,14 +211,17 @@ def build_languages() -> str:
   </g>"""
             )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Language distribution by code volume: HTML 65.1%, JavaScript 15.7%, CSS 13.4%, Python 2.6%, Rust 2.4%, PLpgSQL 0.7%, TypeScript 0.2%">
+    aria = "Language distribution by code volume: " + ", ".join(
+        f"{name} {pct:.1f}%" for name, pct, _ in languages
+    )
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{esc(aria)}">
   <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" fill="{BG}" stroke="{FAINT}"/>
   <text x="28" y="38" font-family="{MONO}" font-size="18" font-weight="700" letter-spacing="2" fill="{ACID}">LANGUAGES</text>
   <text x="572" y="38" text-anchor="end" font-family="{MONO}" font-size="12.5" letter-spacing="1.2" fill="{DIM}">BY CODE VOLUME</text>
 {chr(10).join(segments)}
 {chr(10).join(legend)}
-  <text x="28" y="224" font-family="{MONO}" font-size="11" letter-spacing="1" fill="#5F5F5F">GITHUB LINGUIST · PUBLIC REPOS · SNAPSHOT 2026.12</text>
-  <text x="572" y="224" text-anchor="end" font-family="{MONO}" font-size="11" letter-spacing="1" fill="#5F5F5F">07 LANGUAGES</text>
+  <text x="28" y="224" font-family="{MONO}" font-size="11" letter-spacing="1" fill="#5F5F5F">GITHUB LINGUIST · PUBLIC REPOS · SNAPSHOT {snapshot_label(snapshot['captured_on'])}</text>
+  <text x="572" y="224" text-anchor="end" font-family="{MONO}" font-size="11" letter-spacing="1" fill="#5F5F5F">{len(languages):02d} LANGUAGES</text>
 </svg>
 """
 
@@ -217,11 +230,12 @@ def build_languages() -> str:
 # 4. Open-source snapshot card, pairs with the language card
 # --------------------------------------------------------------------------
 def build_stats() -> str:
+    snapshot = load_snapshot()
     blocks = [
-        (28, 96, "14", "PUBLIC REPOS"),
-        (306, 96, "30", "STARS EARNED"),
-        (28, 170, "351", "CONTRIBUTIONS · 12 MO"),
-        (306, 170, "2021", "ON GITHUB SINCE"),
+        (28, 96, str(snapshot["public_repos"]), "PUBLIC REPOS"),
+        (306, 96, str(snapshot["stars"]), "STARS EARNED"),
+        (28, 170, str(snapshot["total_contributions"]), "CONTRIBUTIONS · 12 MO"),
+        (306, 170, str(snapshot["since"]), "ON GITHUB SINCE"),
     ]
     cells = []
     for x, y, number, label in blocks:
@@ -231,14 +245,19 @@ def build_stats() -> str:
     <text x="{x}" y="{y + 21}" font-family="{MONO}" font-weight="700" font-size="11.5" letter-spacing="1.8" fill="#B8B8B8">{esc(label)}</text>
   </g>"""
         )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" width="600" height="240" role="img" aria-label="GitHub snapshot, December 2026: 14 public repos, 30 stars, 351 contributions in the last 12 months, on GitHub since 2021">
+    aria = (
+        f"GitHub snapshot, {snapshot_label(snapshot['captured_on'])}: {snapshot['public_repos']} public repos, "
+        f"{snapshot['stars']} stars, {snapshot['total_contributions']} contributions in the last 12 months, "
+        f"on GitHub since {snapshot['since']}"
+    )
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" width="600" height="240" role="img" aria-label="{esc(aria)}">
   <rect x="0.5" y="0.5" width="599" height="239" fill="{BG}" stroke="{FAINT}"/>
   <text x="28" y="38" font-family="{MONO}" font-size="18" font-weight="700" letter-spacing="2" fill="{ACID}">OPEN SOURCE</text>
   <text x="572" y="38" text-anchor="end" font-family="{MONO}" font-size="12.5" letter-spacing="1.2" fill="{DIM}">GITHUB SNAPSHOT</text>
   <line x1="28" y1="54" x2="572" y2="54" stroke="{LINE}"/>
   <line x1="290" y1="68" x2="290" y2="196" stroke="{LINE}"/>
 {chr(10).join(cells)}
-  <text x="28" y="224" font-family="{MONO}" font-size="11" letter-spacing="1" fill="#5F5F5F">SOURCE: GITHUB · 2026.12.30</text>
+  <text x="28" y="224" font-family="{MONO}" font-size="11" letter-spacing="1" fill="#5F5F5F">SOURCE: GITHUB · {snapshot_stamp(snapshot['captured_on'])}</text>
   <text x="572" y="224" text-anchor="end" font-family="{MONO}" font-size="11" letter-spacing="1" fill="#5F5F5F">GITHUB.COM/SAQINNOOR</text>
 </svg>
 """
@@ -252,6 +271,9 @@ def build_contributions() -> str:
     weeks = data["weeks"]
     total = data["total"]
     active_days = sum(1 for week in weeks for _, count in week if count > 0)
+    first_day = weeks[0][0][0]
+    last_day = weeks[-1][-1][0]
+    current_year = last_day[:4]
 
     w, h = 900, 232
     grid_x, grid_y, step, cell = 28, 84, 15, 12
@@ -282,7 +304,7 @@ def build_contributions() -> str:
             ym = date[:7]
             if ym != last_month:
                 last_month = ym
-                if date.startswith("2026-") and col > last_col + 1:
+                if date.startswith(current_year) and col > last_col + 1:
                     month_idx = int(date[5:7]) - 1
                     labels.append(f'  <text x="{grid_x + col * step}" y="74" font-family="{MONO}" font-size="10.5" letter-spacing="0.8" fill="{DIM}">{months[month_idx]}</text>')
                     last_col = col
@@ -292,17 +314,18 @@ def build_contributions() -> str:
         f'  <rect x="{769 + i * 13}" y="200" width="10" height="10" fill="{fill}"/>'
         for i, fill in enumerate(swatches)
     )
+    month_range = f"{snapshot_label(first_day)} – {snapshot_label(last_day)}"
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Contribution heatmap for the last 12 months: {total} contributions across {active_days} active days">
   <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" fill="{BG}" stroke="{FAINT}"/>
   <text x="28" y="36" font-family="{MONO}" font-size="15" font-weight="700" letter-spacing="2.4" fill="{ACID}">CONTRIBUTION GRID<tspan dx="8" fill="{DIM}" font-weight="400" font-size="12" letter-spacing="1.4">/ LAST 12 MONTHS</tspan></text>
-  <text x="872" y="36" text-anchor="end" font-family="{MONO}" font-size="12" letter-spacing="1.2" fill="{DIM}">2025.12 – 2026.12</text>
+  <text x="872" y="36" text-anchor="end" font-family="{MONO}" font-size="12" letter-spacing="1.2" fill="{DIM}">{month_range}</text>
   <line x1="28" y1="50" x2="872" y2="50" stroke="{LINE}"/>
 
 {chr(10).join(labels)}
 {chr(10).join(cells)}
 
-  <text x="28" y="210" font-family="{MONO}" font-size="11" letter-spacing="1" fill="#5F5F5F">SNAPSHOT 2026.12.30 · {total} CONTRIBUTIONS · {active_days} ACTIVE DAYS</text>
+  <text x="28" y="210" font-family="{MONO}" font-size="11" letter-spacing="1" fill="#5F5F5F">SNAPSHOT {snapshot_stamp(last_day)} · {total} CONTRIBUTIONS · {active_days} ACTIVE DAYS</text>
   <text x="761" y="210" text-anchor="end" font-family="{MONO}" font-size="10.5" letter-spacing="0.8" fill="{DIM}">LESS</text>
 {legend_squares}
   <text x="839" y="210" font-family="{MONO}" font-size="10.5" letter-spacing="0.8" fill="{DIM}">MORE</text>
