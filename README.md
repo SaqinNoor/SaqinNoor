@@ -81,10 +81,11 @@ I build websites with plain HTML, CSS and JavaScript, and use Three.js and GSAP 
 
 ## 02 / LEADER
 
-Outside of code I'm a Senior Patrol Leader with Bangladesh Scouts at Ideal School & College, leading a unit of more than 200 scouts and cubs. I'm also Deputy Leader on the Red Crescent RCY core committee.
+Outside of code I'm a Senior Patrol Leader with Bangladesh Scouts at Ideal School & College, leading a unit of more than 200 scouts and cubs. I'm also Vice President of Digital Media & Graphics on IAIT's 8th Executive Committee, and Deputy Leader on the Red Crescent RCY core committee.
 
 | ROLE | ORGANISATION | YEARS | WHAT I DO |
 |:--|:--|:--|:--|
+| **Vice President**, Digital Media & Graphics | Ideal Association of Informatics & Technology, 8th Executive Committee | 2026–27 | Leads the Digital Media & Graphics department: all social media posts, all graphics design, teaching members graphics design, and every event design. |
 | **Senior Patrol Leader** | Bangladesh Scouts, Ideal School & College Unit | 2025–27 | Leads 200+ scouts and cub scouts through classes, camps and events. Handles unit discipline and commands the parade team. |
 | **Asst. Patrol Leader** | Bangladesh Scouts, Ideal School & College Unit | 2023–25 | Moved up to Senior Patrol Leader. |
 | **Deputy Leader**, Core Committee | Bangladesh Red Crescent Society, BEISC RCY Team | 2026–27 | Moved up from the Executive Committee. |
