@@ -5,7 +5,7 @@ Run from the repository root:
     python3 tools/generate_assets.py
 
 All values come from the portfolio (saqin.is-a.dev) and the public GitHub
-repositories. Only the language volumes are GitHub Linguist byte counts and
+repositories. The hero banner is built separately by tools/build_banner.py. Only the language volumes are GitHub Linguist byte counts and
 should be refreshed if the public codebase changes significantly.
 """
 
@@ -34,43 +34,13 @@ def esc(text: str) -> str:
 
 
 # --------------------------------------------------------------------------
-# 1. Ticker — a thin acid marquee that sits under the hero banner
-# --------------------------------------------------------------------------
-def build_ticker() -> str:
-    items = [
-        "OPEN FOR COLLABORATION",
-        "WEB DEV CHAMPION — 3RD IAIT NATIONAL IT FEST",
-        "INIT 6.0 — WEB DESIGN RUNNERS-UP",
-        "METADATA-FIXER · 20★ ON GITHUB",
-        "DEV / LEADER / ACHIEVER",
-        "DHAKA, BANGLADESH",
-    ]
-    raw = " ✦ ".join(items) + " ✦ "
-    text = esc(raw)
-    size, spacing = 22, 2.4
-    # advance estimate for the monospace stack, rounded up to a clean period
-    natural = len(raw) * (size * 0.602 + spacing)
-    period = int(math.ceil(natural / 10.0) * 10)
-    duration = round(period / 95.0, 1)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 56" width="1600" height="56" role="img" aria-label="Open for collaboration — Web Dev Champion, 3rd IAIT National IT Fest; INIT 6.0 Web Design Runners-up; Metadata-Fixer; Dev, Leader, Achiever; Dhaka, Bangladesh">
-  <rect width="1600" height="56" fill="{ACID}"/>
-  <g font-family="{MONO}" font-size="{size}" font-weight="700" letter-spacing="{spacing}" fill="#050505">
-    <text x="0" y="36" textLength="{period}" lengthAdjust="spacing">{text}</text>
-    <text x="{period}" y="36" textLength="{period}" lengthAdjust="spacing">{text}</text>
-    <animateTransform attributeName="transform" type="translate" from="0 0" to="-{period} 0" dur="{duration}s" repeatCount="indefinite"/>
-  </g>
-</svg>
-"""
-
-
-# --------------------------------------------------------------------------
-# 2. Stats strip — four fixed facts from the portfolio
+# 1. Stats strip: four fixed facts from the portfolio
 # --------------------------------------------------------------------------
 def build_strip() -> str:
     stats = [
-        ("08", "FIRST-PLACE TITLES", "national fests & olympiads"),
-        ("15", "TOTAL RECOGNITIONS", "titles · podiums · mentions"),
-        ("200+", "SCOUTS LED", "as Senior Patrol Leader"),
+        ("08", "FIRST PLACES", "national fests & olympiads"),
+        ("15", "AWARDS IN TOTAL", "8 wins · 7 runners-up & mentions"),
+        ("200+", "SCOUTS IN THE UNIT", "as Senior Patrol Leader"),
         ("03", "IDENTITIES", "DEV / LEADER / ACHIEVER"),
     ]
     cells = []
@@ -86,7 +56,7 @@ def build_strip() -> str:
     dividers = "\n".join(
         f'  <line x1="{x}" y1="30" x2="{x}" y2="122" stroke="{LINE}"/>' for x in (400, 800, 1200)
     )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 150" width="1600" height="150" role="img" aria-label="At a glance: 8 first-place titles, 15 total recognitions, 200+ scouts led, 3 identities">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 150" width="1600" height="150" role="img" aria-label="At a glance: 8 first places, 15 awards in total, 200+ scouts in the unit, 3 identities">
   <rect x="0.5" y="0.5" width="1599" height="149" fill="{BG}" stroke="{FAINT}"/>
 {dividers}
 {chr(10).join(cells)}
@@ -95,7 +65,7 @@ def build_strip() -> str:
 
 
 # --------------------------------------------------------------------------
-# 3. Skill radar — the six axes and scores from saqin.is-a.dev
+# 2. Skill radar: the six axes and scores from saqin.is-a.dev
 # --------------------------------------------------------------------------
 RADAR = [
     ("FRONTEND", 85, "JS / HTML / CSS", -90),
@@ -170,9 +140,9 @@ def build_radar() -> str:
         )
 
     desc = "; ".join(f"{name} {value} ({sub})" for name, value, sub, _ in RADAR)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Skill radar — {esc(desc)}">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Skill radar: {esc(desc)}">
   <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" fill="{BG}" stroke="{FAINT}"/>
-  <text x="36" y="48" font-family="{MONO}" font-size="15" font-weight="700" letter-spacing="2.4" fill="{ACID}">SKILL RADAR<tspan dx="8" fill="{DIM}" font-weight="400" font-size="12" letter-spacing="1.4">/ SELF-ASSESSED · 0—100</tspan></text>
+  <text x="36" y="48" font-family="{MONO}" font-size="15" font-weight="700" letter-spacing="2.4" fill="{ACID}">SKILL RADAR<tspan dx="8" fill="{DIM}" font-weight="400" font-size="12" letter-spacing="1.4">/ SELF-ASSESSED · 0 TO 100</tspan></text>
   <line x1="36" y1="66" x2="864" y2="66" stroke="#1F1F1F"/>
 
   <!-- radar grid -->
@@ -191,7 +161,7 @@ def build_radar() -> str:
 
 
 # --------------------------------------------------------------------------
-# 4. Language volume card — GitHub Linguist bytes, grouped public repos
+# 3. Language volume card: GitHub Linguist bytes, grouped public repos
 # --------------------------------------------------------------------------
 LANGUAGES = [
     ("HTML", 65.1, "#CCFF00"),
@@ -244,7 +214,7 @@ def build_languages() -> str:
 
 
 # --------------------------------------------------------------------------
-# 5. Open-source snapshot card — pairs with the language card
+# 4. Open-source snapshot card, pairs with the language card
 # --------------------------------------------------------------------------
 def build_stats() -> str:
     blocks = [
@@ -275,7 +245,7 @@ def build_stats() -> str:
 
 
 # --------------------------------------------------------------------------
-# 6. Contribution heatmap — real data from tools/contributions.json
+# 5. Contribution heatmap: real data from tools/contributions.json
 # --------------------------------------------------------------------------
 def build_contributions() -> str:
     data = json.loads((ROOT / "tools" / "contributions.json").read_text())
@@ -326,7 +296,7 @@ def build_contributions() -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Contribution heatmap for the last 12 months: {total} contributions across {active_days} active days">
   <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" fill="{BG}" stroke="{FAINT}"/>
   <text x="28" y="36" font-family="{MONO}" font-size="15" font-weight="700" letter-spacing="2.4" fill="{ACID}">CONTRIBUTION GRID<tspan dx="8" fill="{DIM}" font-weight="400" font-size="12" letter-spacing="1.4">/ LAST 12 MONTHS</tspan></text>
-  <text x="872" y="36" text-anchor="end" font-family="{MONO}" font-size="12" letter-spacing="1.2" fill="{DIM}">2025.12 — 2026.12</text>
+  <text x="872" y="36" text-anchor="end" font-family="{MONO}" font-size="12" letter-spacing="1.2" fill="{DIM}">2025.12 – 2026.12</text>
   <line x1="28" y1="50" x2="872" y2="50" stroke="{LINE}"/>
 
 {chr(10).join(labels)}
@@ -343,7 +313,6 @@ def build_contributions() -> str:
 def main() -> None:
     ASSETS.mkdir(parents=True, exist_ok=True)
     outputs = {
-        "ticker.svg": build_ticker(),
         "strip.svg": build_strip(),
         "radar.svg": build_radar(),
         "languages.svg": build_languages(),

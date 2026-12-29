@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" role="img" aria-label="Skill radar — FRONTEND 85 (JS / HTML / CSS); 3D &amp; VISUAL 75 (Three.js / WebGL / GSAP); BACKEND 60 (Python); DEPLOY 70 (Vercel); TOOLS 80 (Git / Vite / Lenis); DESIGN 65 (UI/UX / Lucide)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" role="img" aria-label="Skill radar: FRONTEND 85 (JS / HTML / CSS); 3D &amp; VISUAL 75 (Three.js / WebGL / GSAP); BACKEND 60 (Python); DEPLOY 70 (Vercel); TOOLS 80 (Git / Vite / Lenis); DESIGN 65 (UI/UX / Lucide)">
   <rect x="0.5" y="0.5" width="899" height="579" fill="#0A0A0A" stroke="#262626"/>
-  <text x="36" y="48" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'DejaVu Sans Mono',monospace" font-size="15" font-weight="700" letter-spacing="2.4" fill="#CCFF00">SKILL RADAR<tspan dx="8" fill="#6E6E6E" font-weight="400" font-size="12" letter-spacing="1.4">/ SELF-ASSESSED · 0—100</tspan></text>
+  <text x="36" y="48" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'DejaVu Sans Mono',monospace" font-size="15" font-weight="700" letter-spacing="2.4" fill="#CCFF00">SKILL RADAR<tspan dx="8" fill="#6E6E6E" font-weight="400" font-size="12" letter-spacing="1.4">/ SELF-ASSESSED · 0 TO 100</tspan></text>
   <line x1="36" y1="66" x2="864" y2="66" stroke="#1F1F1F"/>
 
   <!-- radar grid -->
