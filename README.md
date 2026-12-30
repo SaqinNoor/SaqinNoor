@@ -1,148 +1,146 @@
 <div align="center">
-  <a href="https://saqin.is-a.dev"><img src="assets/banner.svg" alt="Saqin Noor, student, developer and leader in Dhaka, Bangladesh" width="100%"></a>
+  <a href="https://saqin.is-a.dev">
+    <img src="assets/banner.svg" alt="Saqin Noor — Frontend & WebGL, Ideal School & College, Dhaka, Bangladesh" width="100%" />
+  </a>
 </div>
 
 <p align="center">
-  <a href="https://saqin.is-a.dev"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=900&color=CCFF00&background=050505&center=true&vCenter=true&width=820&height=46&lines=student%20at%20Ideal%20School%20%26%20College%2C%20Dhaka;I%20build%20websites%20and%20small%20terminal%20tools;Senior%20Patrol%20Leader%2C%20Bangladesh%20Scouts;I%20take%20photos%20around%20Dhaka" alt="student at Ideal School & College, Dhaka; I build websites and small terminal tools; Senior Patrol Leader, Bangladesh Scouts; I take photos around Dhaka"></a>
+  <a href="https://saqin.is-a.dev"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=1100&color=F4F4F4&background=000000&center=true&vCenter=true&width=760&height=40&lines=frontend+%26+webgl+systems+%C2%B7+ideal+school+%26+college%2C+dhaka;real-time+glsl+shaders%2C+bayer+dither+%26+interactive+ui;senior+patrol+leader+%C2%B7+vp+digital+media+%26+graphics%2C+iait;20+curated+frames+from+dhaka+%C2%B7+optical+archive" alt="Frontend & WebGL systems, real-time GLSL shaders, leadership and photography" /></a>
 </p>
 
 <p align="center">
-  <a href="https://saqin.is-a.dev"><img src="https://img.shields.io/badge/PORTFOLIO-saqin.is--a.dev-CCFF00?style=for-the-badge&labelColor=0A0A0A&logo=vercel&logoColor=CCFF00" alt="Portfolio: saqin.is-a.dev"></a>
-  <a href="mailto:contact@saqin.is-a.dev"><img src="https://img.shields.io/badge/EMAIL-contact%40saqin.is--a.dev-CCFF00?style=for-the-badge&labelColor=0A0A0A&logo=gmail&logoColor=CCFF00" alt="Email: contact@saqin.is-a.dev"></a>
-  <a href="https://github.com/SaqinNoor"><img src="https://img.shields.io/badge/GITHUB-SaqinNoor-CCFF00?style=for-the-badge&labelColor=0A0A0A&logo=github&logoColor=CCFF00" alt="GitHub: SaqinNoor"></a>
-  <a href="https://x.com/SaqinNoor"><img src="https://img.shields.io/badge/X-SaqinNoor-CCFF00?style=for-the-badge&labelColor=0A0A0A&logo=x&logoColor=CCFF00" alt="X: SaqinNoor"></a>
-  <a href="https://www.instagram.com/saqin_noor/"><img src="https://img.shields.io/badge/INSTAGRAM-saqin__noor-CCFF00?style=for-the-badge&labelColor=0A0A0A&logo=instagram&logoColor=CCFF00" alt="Instagram: saqin_noor"></a>
+  <a href="https://saqin.is-a.dev"><img src="https://img.shields.io/badge/PORTFOLIO-saqin.is--a.dev-FFFFFF?style=for-the-badge&labelColor=050505&logo=vercel&logoColor=FFFFFF" alt="Portfolio: saqin.is-a.dev" /></a>
+  <a href="mailto:contact@saqin.is-a.dev"><img src="https://img.shields.io/badge/EMAIL-contact%40saqin.is--a.dev-FFFFFF?style=for-the-badge&labelColor=050505&logo=maildotru&logoColor=FFFFFF" alt="Email: contact@saqin.is-a.dev" /></a>
+  <a href="https://github.com/SaqinNoor"><img src="https://img.shields.io/badge/GITHUB-SaqinNoor-FFFFFF?style=for-the-badge&labelColor=050505&logo=github&logoColor=FFFFFF" alt="GitHub: SaqinNoor" /></a>
+  <a href="https://x.com/SaqinNoor"><img src="https://img.shields.io/badge/X-SaqinNoor-FFFFFF?style=for-the-badge&labelColor=050505&logo=x&logoColor=FFFFFF" alt="X: SaqinNoor" /></a>
+  <a href="https://www.instagram.com/saqin_noor/"><img src="https://img.shields.io/badge/INSTAGRAM-saqin__noor-FFFFFF?style=for-the-badge&labelColor=050505&logo=instagram&logoColor=FFFFFF" alt="Instagram: saqin_noor" /></a>
 </p>
 
 ```console
-saqin:~$ whoami
-Saqin Noor, ISC-27
-Ideal School & College, Dhaka, Bangladesh
+saqin@dhk:~$ whoami
+Saqin Noor — ISC-27 · Ideal School & College, Dhaka, Bangladesh (23.7465° N, 90.4152° E)
 
-saqin:~$ cat now.txt
-I build websites with vanilla JS, Three.js and GSAP, and small tools for the terminal.
-I'm Senior Patrol Leader of my Scouts unit and take photos around Dhaka.
+saqin@dhk:~$ cat dossier.txt
+Frontend engineering, real-time GLSL shaders, 3D web experiences & small terminal tools.
+Defined by engineering, leadership, and competitive craft.
 ```
 
-<p align="center"><img src="assets/strip.svg" width="100%" alt="At a glance: 8 first places, 15 awards in total, 200+ scouts in the unit, 3 identities"></p>
+<p align="center">
+  <img src="assets/strip.svg" width="100%" alt="08 first places, 15 total honors, 200+ scouts led, 20 Dhaka frames" />
+</p>
 
-## 01 / DEV
+---
 
-I build websites with plain HTML, CSS and JavaScript, and use Three.js and GSAP when a page needs 3D or motion. Sometimes I write a command-line tool to fix something. Student at Ideal School & College, Dhaka (Batch 27).
+### `01` · Selected Work
 
-### // Selected work
+Building sharp, sterile, framework-light interfaces with real-time shaders, kinetic typography, and fluid motion.
 
-| PROJECT | ABOUT | STACK | LINKS |
+| PROJECT | OVERVIEW | STACK | LINKS |
 |:--|:--|:--|:--|
-| **[The Nervous System of the Earth](https://nsoe-project.vercel.app)**<br><sub>3RD IAIT CHAMPION · INIT 6.0 RUNNERS-UP</sub> | A 3D map of the world's subsea cable network on a scroll-driven page. You start on a globe with real cable routes, then scroll down into the ocean past wireframe marine life and data cards. | `Three.js` `GSAP` `Lenis` `Vanilla JS` | [live ↗](https://nsoe-project.vercel.app) · [src](https://github.com/SaqinNoor/nsoe-project) |
-| **[IAIT Website](https://iaitorg.info)**<br><sub>LIVE AT IAITORG.INFO</sub> | Site for Ideal School & College's ICT club. Page sections are generated from JSON files, and member accounts run on Supabase with Postgres, row-level security and private storage. | `Vite` `JavaScript` `Supabase` `PostgreSQL` | [live ↗](https://iaitorg.info) · [src](https://github.com/SaqinNoor/iait-homepage) |
-| **[IELC Official Site](https://ielc-homepage.vercel.app)**<br><sub>PROPOSAL · IDEAL ENGLISH LANGUAGE CLUB</sub> | A proposed redesign for the Ideal English Language Club site, with pinned horizontal scrolling, scroll reveals, a magnetic cursor and page transitions. | `Vite` `GSAP` `Lenis` `CSS` | [live ↗](https://ielc-homepage.vercel.app) · [src](https://github.com/SaqinNoor/IELC-Homepage) |
-| **[6th NELC Homepage](https://6thnelc.vercel.app)**<br><sub>6TH NATIONAL ENGLISH LANGUAGE CARNIVAL</sub> | Event site for the 6th National English Language Carnival, built as a single HTML file. | `HTML` `CSS` `Vanilla JS` | [live ↗](https://6thnelc.vercel.app) · [src](https://github.com/SaqinNoor/6th-NELC-Homepage) |
-| **[Metadata-Fixer](https://github.com/SaqinNoor/Metadata-Fixer)**<br><sub>20★ · OPEN SOURCE</sub> | Reads the JSON sidecar files from a Google Takeout export and writes the original photo and video dates back into EXIF. Handles truncated and duplicated filenames, and has dry-run and trash options. | `Python` `ExifTool` `uv` | [src ↗](https://github.com/SaqinNoor/Metadata-Fixer) |
-| **[SystemVisor](https://github.com/SaqinNoor/SystemVisor)**<br><sub>RUST TUI · PRE-BUILT WINDOWS BINARY</sub> | A Windows 11 system monitor for the terminal. Shows CPU, memory, disk, network and the busiest processes with Ratatui. | `Rust` `Ratatui` | [src ↗](https://github.com/SaqinNoor/SystemVisor) · [releases](https://github.com/SaqinNoor/SystemVisor/releases) |
-| **[Portfolio](https://saqin.is-a.dev)**<br><sub>PERSONAL SITE · SAQIN.IS-A.DEV</sub> | My personal site: custom loader, dot-grid hero, magnetic cursor, and a photo gallery that keeps each photo's original aspect ratio. No framework. | `Vite` `Three.js` `GSAP` `Lenis` | [live ↗](https://saqin.is-a.dev) · [src](https://github.com/SaqinNoor/Portfolio) |
+| **[saqin.is-a.dev](https://saqin.is-a.dev)**<br><sub>PERSONAL PORTFOLIO · V2</sub> | Sterile monochrome **Vercel × ctOS** rebuild: custom Three.js GLSL 8×8 Bayer dither hero & iris-dissolve loader, animated Dither Prism brand mark, halftone-to-optical photo archive with FLIP zoom, interactive shell, skill radar, and live GitHub telemetry. | `Vite` `Three.js` `GLSL` `GSAP` `Lenis` | [live ↗](https://saqin.is-a.dev) · [src](https://github.com/SaqinNoor/Portfolio) |
+| **[The Nervous System of the Earth](https://nsoe-project.vercel.app)**<br><sub>3RD IAIT CHAMPION · INIT 6.0 RUNNERS UP</sub> | Interactive 3D visualization mapping global subsea fiber-optic cables on a scroll-driven globe using real GeoJSON datasets and atmospheric ocean scenes. | `Three.js` `WebGL` `GeoJSON` `GSAP` | [live ↗](https://nsoe-project.vercel.app) · [src](https://github.com/SaqinNoor/nsoe-project) |
+| **[IAIT Website](https://iaitorg.info)**<br><sub>LIVE AT IAITORG.INFO</sub> | Official platform for Ideal Association of Informatics & Technology with JSON-driven sections, Supabase auth, Postgres RLS member accounts, and an admin panel. | `Vite` `Supabase` `PostgreSQL` `JS` | [live ↗](https://iaitorg.info) · [src](https://github.com/SaqinNoor/iait-homepage) |
+| **[6th NELC Homepage](https://6thnelc.vercel.app)**<br><sub>6TH NATIONAL ENGLISH LANGUAGE CARNIVAL</sub> | Official event portal for Ideal English Language Club's 6th national fest, crafted as a fast single-file site. | `HTML` `CSS` `Vanilla JS` | [live ↗](https://6thnelc.vercel.app) · [src](https://github.com/SaqinNoor/6th-NELC-Homepage) |
+| **[IELC Official Site](https://ielc-homepage.vercel.app)**<br><sub>CONCEPT &amp; REDESIGN</sub> | Proposed institutional redesign featuring pinned horizontal scrolling, scroll choreography, and responsive editorial structure. | `Vite` `GSAP` `Lenis` `CSS` | [live ↗](https://ielc-homepage.vercel.app) · [src](https://github.com/SaqinNoor/IELC-Homepage) |
+| **[Metadata-Fixer](https://github.com/SaqinNoor/Metadata-Fixer)**<br><sub>20★ · OPEN SOURCE CLI</sub> | Reads Google Takeout JSON sidecars and restores original capture dates into photo/video EXIF via ExifTool. Supports dry-run, truncated/duplicate names, and safe trash handling. | `Python` `ExifTool` `uv` | [src ↗](https://github.com/SaqinNoor/Metadata-Fixer) |
+| **[SystemVisor](https://github.com/SaqinNoor/SystemVisor)**<br><sub>RUST TUI · WINDOWS 11</sub> | Lightweight terminal system monitor displaying live CPU, memory, disk, network, and process telemetry using Ratatui. | `Rust` `Ratatui` | [src ↗](https://github.com/SaqinNoor/SystemVisor) · [releases](https://github.com/SaqinNoor/SystemVisor/releases) |
 
-**More repos:** [Birthday-Calendar-Importer](https://github.com/SaqinNoor/Birthday-Calendar-Importer) imports birthdays from Excel or CSV files into Google Calendar. [3rd-IAIT](https://github.com/SaqinNoor/3rd-IAIT) and [INIT-6.0](https://github.com/SaqinNoor/INIT-6.0) are the competition builds of NSOE.
+<sub>More repositories: [Birthday-Calendar-Importer](https://github.com/SaqinNoor/Birthday-Calendar-Importer) · [3rd-IAIT](https://github.com/SaqinNoor/3rd-IAIT) · [INIT-6.0](https://github.com/SaqinNoor/INIT-6.0)</sub>
 
-### // Skills
+---
 
-<p align="center"><img src="assets/radar.svg" width="100%" alt="Skill radar: frontend 85, 3D and visual 75, backend 60, deploy 70, tools 80, design 65"></p>
+### `02` · Systems &amp; Telemetry
+
+<p align="center">
+  <img src="assets/radar.svg" width="100%" alt="Proficiency matrix: Frontend 85, 3D & Visual 75, Backend 60, Deploy 70, Tools 80, Design 65" />
+</p>
 
 - **Languages:** JavaScript, Python, TypeScript, Rust, C++, Kotlin, HTML, CSS
-- **Frameworks & libraries:** Three.js, GSAP, Express.js, Tailwind CSS, Lenis
-- **Data:** PostgreSQL, Supabase, MongoDB, Firebase
-- **Tools:** Vite, Git, Vercel, Docker, Figma, Lucide
-- **Concepts:** WebGL, 3D graphics, REST APIs, CI/CD, UI/UX
+- **Frameworks:** Three.js, GSAP, Express.js, Tailwind CSS
+- **Databases:** MongoDB, PostgreSQL, Supabase, Firebase
+- **Tools:** Vite, Git, Vercel, Docker, Figma, Lenis, Lucide
+- **Concepts:** WebGL, GLSL Shaders, 3D Graphics, REST APIs, CI/CD, UI/UX
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-CCFF00?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-CCFF00?style=for-the-badge&logo=typescript&logoColor=000000" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Python-CCFF00?style=for-the-badge&logo=python&logoColor=000000" alt="Python">
-  <img src="https://img.shields.io/badge/Rust-CCFF00?style=for-the-badge&logo=rust&logoColor=000000" alt="Rust">
-  <img src="https://img.shields.io/badge/HTML5-CCFF00?style=for-the-badge&logo=html5&logoColor=000000" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS-CCFF00?style=for-the-badge&logo=css&logoColor=000000" alt="CSS">
-  <br>
-  <img src="https://img.shields.io/badge/Three.js-CCFF00?style=for-the-badge&logo=threedotjs&logoColor=000000" alt="Three.js">
-  <img src="https://img.shields.io/badge/GSAP-CCFF00?style=for-the-badge&logo=greensock&logoColor=000000" alt="GSAP">
-  <img src="https://img.shields.io/badge/Vite-CCFF00?style=for-the-badge&logo=vite&logoColor=000000" alt="Vite">
-  <img src="https://img.shields.io/badge/Supabase-CCFF00?style=for-the-badge&logo=supabase&logoColor=000000" alt="Supabase">
-  <img src="https://img.shields.io/badge/PostgreSQL-CCFF00?style=for-the-badge&logo=postgresql&logoColor=000000" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Vercel-CCFF00?style=for-the-badge&logo=vercel&logoColor=000000" alt="Vercel">
+  <img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-0A0A0A?style=flat-square&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-0A0A0A?style=flat-square&logo=rust&logoColor=FFFFFF" alt="Rust" />
+  <img src="https://img.shields.io/badge/Three.js-0A0A0A?style=flat-square&logo=threedotjs&logoColor=FFFFFF" alt="Three.js" />
+  <img src="https://img.shields.io/badge/GSAP-0A0A0A?style=flat-square&logo=greensock&logoColor=FFFFFF" alt="GSAP" />
+  <img src="https://img.shields.io/badge/Vite-0A0A0A?style=flat-square&logo=vite&logoColor=FFFFFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/Supabase-0A0A0A?style=flat-square&logo=supabase&logoColor=FFFFFF" alt="Supabase" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0A0A0A?style=flat-square&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Vercel-0A0A0A?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Docker-0A0A0A?style=flat-square&logo=docker&logoColor=FFFFFF" alt="Docker" />
 </p>
-
-### // GitHub
 
 <p align="center">
-  <img src="assets/stats.svg" width="49%" alt="GitHub snapshot: public repos, stars, contributions in the last 12 months, and the year I joined GitHub">
-  <img src="assets/languages.svg" width="49%" alt="Language distribution by code volume across public repos">
+  <img src="assets/stats.svg" width="49.5%" alt="Open-source GitHub telemetry snapshot" />
+  <img src="assets/languages.svg" width="49.5%" alt="Language distribution by code volume" />
 </p>
 
-<p align="center"><img src="assets/contributions.svg" width="100%" alt="Contribution heatmap for the last 12 months"></p>
+<p align="center">
+  <img src="assets/contributions.svg" width="100%" alt="Activity pulse dot matrix for the last 12 months" />
+</p>
 
-## 02 / LEADER
+---
 
-Outside of code I'm a Senior Patrol Leader with Bangladesh Scouts at Ideal School & College, leading a unit of more than 200 scouts and cubs. I'm also Vice President of Digital Media & Graphics on IAIT's 8th Executive Committee, and Deputy Leader on the Red Crescent RCY core committee.
+### `03` · Leadership
 
-| ROLE | ORGANISATION | YEARS | WHAT I DO |
+| ORGANIZATION | ROLE | PERIOD | SCOPE |
 |:--|:--|:--|:--|
-| **Vice President**, Digital Media & Graphics | Ideal Association of Informatics & Technology, 8th Executive Committee | 2026–27 | Leads the Digital Media & Graphics department: all social media posts, all graphics design, teaching members graphics design, and every event design. |
-| **Senior Patrol Leader** | Bangladesh Scouts, Ideal School & College Unit | 2025–27 | Leads 200+ scouts and cub scouts through classes, camps and events. Handles unit discipline and commands the parade team. |
-| **Asst. Patrol Leader** | Bangladesh Scouts, Ideal School & College Unit | 2023–25 | Moved up to Senior Patrol Leader. |
-| **Deputy Leader**, Core Committee | Bangladesh Red Crescent Society, BEISC RCY Team | 2026–27 | Moved up from the Executive Committee. |
-| **Asst. Sub Team Leader**, Executive Committee | Bangladesh Red Crescent Society, BEISC RCY Team | 2024–26 | Served on the Executive Committee. |
-| **Head Volunteer** | Ideal School & College | Ongoing | Helps keep discipline on campus, checks uniforms, and handles whatever comes up during school hours and events. |
+| **Bangladesh Scouts**<br><sub>Ideal School &amp; College Unit</sub> | **Senior Patrol Leader**<br><sub>prev. Asst. Patrol Leader (2023–25)</sub> | `2025 — 2027` | Leading 200+ Scouts &amp; Cub Scouts through classes, camps, and events. Unit discipline &amp; parade command *(Champion 2024 · Runners-up 2025, 2026)*. |
+| **Red Crescent Society**<br><sub>BEISC RCY Team</sub> | **Deputy Leader** · Core Committee<br><sub>prev. Asst. Sub Team Leader (2024–26)</sub> | `2026 — 2027` | Coordinating humanitarian drills, volunteer readiness, and executive operations across the school RCY unit. |
+| **Campus Leadership**<br><sub>Ideal School &amp; College</sub> | **Head Volunteer** · Student Discipline | `Active` | Maintaining student discipline, uniform vetting, and on-ground coordination during school hours and major events. |
+| **22nd JLRC National Language Fiesta 2026**<br><sub>Josephite Language and Readers Club</sub> | **Campus Ambassador**<br><sub>Ideal School &amp; College</sub> | `2026` | Represented Ideal School &amp; College as Campus Ambassador for the 22nd JLRC National Language Fiesta 2026. |
+| **Ideal Association of Informatics &amp; Technology**<br><sub>Ideal School &amp; College</sub> | **Vice President of Digital Media &amp; Graphics**<br><sub>8th Executive Committee</sub> | `2026 — 2027` | Directing Digital Media &amp; Graphics — social media visuals, event identity systems, graphics production, and member mentorship. |
 
-**Parade team:** Champion 2024, runners-up 2025 and 2026.
+---
 
-## 03 / ACHIEVER
+### `04` · Honors (`15` Listed · `8` First Places)
 
-**8 first places and 7 other podium finishes or mentions.** Three of the wins came at the 3rd IAIT National IT Fest 2026: Web Development, Logo Design and Story Writing.
-
-### // First places (8)
-
-| EVENT | SEGMENT | RESULT |
+| PLACEMENT | EVENT | SEGMENT |
 |:--|:--|:--|
-| 3rd IAIT National IT Fest 2026 | Web Development | **1st** |
-| 3rd IAIT National IT Fest 2026 | Logo Design | **1st** |
-| 3rd IAIT National IT Fest 2026 | Story Writing | **1st** |
-| 9th Notre Dame National Earth & Space Summit | Astro & Eco Ideation | **1st** |
-| 9th Notre Dame National English Carnival | Book Based Quiz | **1st** |
-| 8th Notre Dame National Earth & Space Summit | Earth Science Olympiad | **1st** |
-| 2nd Notre Dame Virtual Business Combat 2025 | Business | **1st** |
-| 4th Viqarunnisa English Language Fiesta | Spell Bee | **1st** |
+| **Champion** | 3rd IAIT National IT Fest 2026 | `Web Development` |
+| **Champion** | 3rd IAIT National IT Fest 2026 | `Logo Design` |
+| **Champion** | 3rd IAIT National IT Fest 2026 | `Story Writing` |
+| **Champion** | 9th Notre Dame National Earth &amp; Space Summit | `Astro & Eco Ideation` |
+| **Champion** | 9th Notre Dame National English Carnival | `Book Based Quiz` |
+| **Champion** | 8th Notre Dame National Earth &amp; Space Summit | `Earth Science Olympiad` |
+| **Champion** | 2nd Notre Dame Virtual Business Combat 2025 | `Business` |
+| **1st Place** | 4th Viqarunnisa English Language Fiesta | `Spell Bee` |
+| **Runners Up** | INIT 6.0 · Notre Dame Information &amp; Technology Club | `Web Design` |
+| **1st Runners Up** | 2nd IAIT National IT Festival | `Web Development` |
+| **Runners Up** | 3rd IAIT National IT Fest 2026 | `Poster Design` |
+| **1st Runners Up** | 6th National English Language Carnival | `Photography` |
+| **Runner Up** | 9th Notre Dame National Earth &amp; Space Summit | `Sci-Fi Story Writing` |
+| **2nd Runner Up** | 9th Notre Dame National English Carnival | `Review Submission` |
+| **Special Mention 1** | Scholastica Model United Nations IX | `MUN · Oman (GA6)` |
 
-### // Runners-up and mentions (7)
+---
 
-| EVENT | SEGMENT | RESULT |
-|:--|:--|:--|
-| 3rd IAIT National IT Fest 2026 | Poster Design | **Runners-up** |
-| 6th National English Language Carnival | Photography | **1st runners-up** |
-| 9th Notre Dame National Earth & Space Summit | Sci-Fi Story Writing | **Runner-up** |
-| 9th Notre Dame National English Carnival | Review Submission | **2nd runner-up** |
-| 2nd IAIT National IT Festival | Web Development | **1st runners-up** |
-| INIT 6.0, Notre Dame IT Club | Web Design | **Runners-up** |
-| Scholastica Model United Nations IX | Delegate of Oman, GA6 (Legal) | **Special Mention 1** |
+### `05` · Optical Archive
 
-## PHOTOGRAPHS / SONY DSC-W110
-
-Photos I took around Dhaka on a Sony DSC-W110. More of them are on my portfolio.
+20 curated street, dusk, and architectural frames from Dhaka — view the full halftone-to-optical archive on **[saqin.is-a.dev/#lens](https://saqin.is-a.dev/#lens)**.
 
 <p align="center">
-  <a href="https://saqin.is-a.dev"><img src="assets/lens/garden.webp" width="24%" alt="Garden path in afternoon light"></a>
-  <a href="https://saqin.is-a.dev"><img src="assets/lens/jatrabari.webp" width="24%" alt="Khilgaon and Jatrabari road signs above a busy street"></a>
-  <a href="https://saqin.is-a.dev"><img src="assets/lens/minaret.webp" width="24%" alt="An aircraft passing above a minaret"></a>
-  <a href="https://saqin.is-a.dev"><img src="assets/lens/sylvan.webp" width="24%" alt="Trees and light in Sylvan Sanctuary"></a>
+  <a href="https://saqin.is-a.dev/#lens"><img src="assets/lens/molten-arches.webp" width="24.2%" alt="Molten Arches — Dhaka" /></a>
+  <a href="https://saqin.is-a.dev/#lens"><img src="assets/lens/phosphor-shoreline.webp" width="24.2%" alt="Phosphor Shoreline — Dhaka" /></a>
+  <a href="https://saqin.is-a.dev/#lens"><img src="assets/lens/steel-horizon.webp" width="24.2%" alt="Steel Horizon — Dhaka" /></a>
+  <a href="https://saqin.is-a.dev/#lens"><img src="assets/lens/cathedral-of-roots.webp" width="24.2%" alt="Cathedral of Roots — Dhaka" /></a>
 </p>
 
-## CONTACT
+<p align="center">
+  <sub><code>01</code> Molten Arches &nbsp;·&nbsp; <code>02</code> Phosphor Shoreline &nbsp;·&nbsp; <code>04</code> Steel Horizon &nbsp;·&nbsp; <code>08</code> Cathedral of Roots</sub>
+</p>
 
-```console
-saqin:~$ contact
-email      contact@saqin.is-a.dev
-portfolio  saqin.is-a.dev
-github     github.com/SaqinNoor
-x          x.com/SaqinNoor
-instagram  instagram.com/saqin_noor
-```
+---
 
-<p align="center"><sub>Dhaka, Bangladesh · <a href="https://saqin.is-a.dev">saqin.is-a.dev</a> · © 2026 Saqin Noor</sub></p>
+<p align="center">
+  <a href="https://saqin.is-a.dev"><img src="assets/prism.svg" width="38" height="38" alt="Dither Prism mark" /></a>
+</p>
+
+<p align="center">
+  <sub><code>SAQIN.IS-A.DEV</code> &nbsp;·&nbsp; <a href="mailto:contact@saqin.is-a.dev">contact@saqin.is-a.dev</a> &nbsp;·&nbsp; Dhaka, Bangladesh &nbsp;·&nbsp; © 2026 Saqin Noor</sub>
+</p>
