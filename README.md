@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://saqin.is-a.dev">
-    <img src="assets/banner.svg" alt="Saqin Noor — Frontend & WebGL, Ideal School & College, Dhaka, Bangladesh" width="100%" />
+    <img src="assets/banner.svg" alt="Saqin Noor · Frontend & WebGL, Ideal School & College, Dhaka, Bangladesh" width="100%" />
   </a>
 </div>
 
@@ -18,7 +18,7 @@
 
 ```console
 saqin@dhk:~$ whoami
-Saqin Noor — ISC-27 · Ideal School & College, Dhaka, Bangladesh (23.7465° N, 90.4152° E)
+Saqin Noor · ISC-27 · Ideal School & College, Dhaka, Bangladesh (23.7465° N, 90.4152° E)
 
 saqin@dhk:~$ cat dossier.txt
 Frontend engineering, real-time GLSL shaders, 3D web experiences & small terminal tools.
@@ -37,7 +37,7 @@ Building sharp, sterile, framework-light interfaces with real-time shaders, kine
 
 | PROJECT | OVERVIEW | STACK | LINKS |
 |:--|:--|:--|:--|
-| **[saqin.is-a.dev](https://saqin.is-a.dev)**<br><sub>PERSONAL PORTFOLIO · V2</sub> | Sterile monochrome **Vercel × ctOS** rebuild: custom Three.js GLSL 8×8 Bayer dither hero & iris-dissolve loader, animated Dither Prism brand mark, halftone-to-optical photo archive with FLIP zoom, interactive shell, skill radar, and live GitHub telemetry. | `Vite` `Three.js` `GLSL` `GSAP` `Lenis` | [live ↗](https://saqin.is-a.dev) · [src](https://github.com/SaqinNoor/Portfolio) |
+| **[saqin.is-a.dev](https://saqin.is-a.dev)**<br><sub>PERSONAL PORTFOLIO · V2</sub> | Sterile monochrome **ctOS** rebuild: custom Three.js GLSL 8×8 Bayer dither hero & iris-dissolve loader, animated Dither Prism brand mark, halftone-to-optical photo archive with FLIP zoom, interactive shell, skill radar, and live GitHub telemetry. | `Vite` `Three.js` `GLSL` `GSAP` `Lenis` | [live ↗](https://saqin.is-a.dev) · [src](https://github.com/SaqinNoor/Portfolio) |
 | **[The Nervous System of the Earth](https://nsoe-project.vercel.app)**<br><sub>3RD IAIT CHAMPION · INIT 6.0 RUNNERS UP</sub> | Interactive 3D visualization mapping global subsea fiber-optic cables on a scroll-driven globe using real GeoJSON datasets and atmospheric ocean scenes. | `Three.js` `WebGL` `GeoJSON` `GSAP` | [live ↗](https://nsoe-project.vercel.app) · [src](https://github.com/SaqinNoor/nsoe-project) |
 | **[IAIT Website](https://iaitorg.info)**<br><sub>LIVE AT IAITORG.INFO</sub> | Official platform for Ideal Association of Informatics & Technology with JSON-driven sections, Supabase auth, Postgres RLS member accounts, and an admin panel. | `Vite` `Supabase` `PostgreSQL` `JS` | [live ↗](https://iaitorg.info) · [src](https://github.com/SaqinNoor/iait-homepage) |
 | **[6th NELC Homepage](https://6thnelc.vercel.app)**<br><sub>6TH NATIONAL ENGLISH LANGUAGE CARNIVAL</sub> | Official event portal for Ideal English Language Club's 6th national fest, crafted as a fast single-file site. | `HTML` `CSS` `Vanilla JS` | [live ↗](https://6thnelc.vercel.app) · [src](https://github.com/SaqinNoor/6th-NELC-Homepage) |
@@ -90,11 +90,11 @@ Building sharp, sterile, framework-light interfaces with real-time shaders, kine
 
 | ORGANIZATION | ROLE | PERIOD | SCOPE |
 |:--|:--|:--|:--|
-| **Bangladesh Scouts**<br><sub>Ideal School &amp; College Unit</sub> | **Senior Patrol Leader**<br><sub>prev. Asst. Patrol Leader (2023–25)</sub> | `2025 — 2027` | Leading 200+ Scouts &amp; Cub Scouts through classes, camps, and events. Unit discipline &amp; parade command *(Champion 2024 · Runners-up 2025, 2026)*. |
-| **Red Crescent Society**<br><sub>BEISC RCY Team</sub> | **Deputy Leader** · Core Committee<br><sub>prev. Asst. Sub Team Leader (2024–26)</sub> | `2026 — 2027` | Coordinating humanitarian drills, volunteer readiness, and executive operations across the school RCY unit. |
+| **Bangladesh Scouts**<br><sub>Ideal School &amp; College Unit</sub> | **Senior Patrol Leader**<br><sub>prev. Asst. Patrol Leader (2023–25)</sub> | `2025–2027` | Leading 200+ Scouts &amp; Cub Scouts through classes, camps, and events. Unit discipline &amp; parade command *(Champion 2024 · Runners-up 2025, 2026)*. |
+| **Red Crescent Society**<br><sub>BEISC RCY Team</sub> | **Deputy Leader** · Core Committee<br><sub>prev. Asst. Sub Team Leader (2024–26)</sub> | `2026–2027` | Coordinating humanitarian drills, volunteer readiness, and executive operations across the school RCY unit. |
 | **Campus Leadership**<br><sub>Ideal School &amp; College</sub> | **Head Volunteer** · Student Discipline | `Active` | Maintaining student discipline, uniform vetting, and on-ground coordination during school hours and major events. |
 | **22nd JLRC National Language Fiesta 2026**<br><sub>Josephite Language and Readers Club</sub> | **Campus Ambassador**<br><sub>Ideal School &amp; College</sub> | `2026` | Represented Ideal School &amp; College as Campus Ambassador for the 22nd JLRC National Language Fiesta 2026. |
-| **Ideal Association of Informatics &amp; Technology**<br><sub>Ideal School &amp; College</sub> | **Vice President of Digital Media &amp; Graphics**<br><sub>8th Executive Committee</sub> | `2026 — 2027` | Directing Digital Media &amp; Graphics — social media visuals, event identity systems, graphics production, and member mentorship. |
+| **Ideal Association of Informatics &amp; Technology**<br><sub>Ideal School &amp; College</sub> | **Vice President of Digital Media &amp; Graphics**<br><sub>8th Executive Committee</sub> | `2026–2027` | Directing Digital Media &amp; Graphics: social media visuals, event identity systems, graphics production, and member mentorship. |
 
 ---
 
@@ -122,13 +122,13 @@ Building sharp, sterile, framework-light interfaces with real-time shaders, kine
 
 ### `05` · Optical Archive
 
-20 curated street, dusk, and architectural frames from Dhaka — view the full halftone-to-optical archive on **[saqin.is-a.dev/#lens](https://saqin.is-a.dev/#lens)**.
+20 curated street, dusk, and architectural frames from Dhaka. View the full halftone-to-optical archive on **[saqin.is-a.dev/#lens](https://saqin.is-a.dev/#lens)**.
 
 <p align="center">
-  <a href="https://saqin.is-a.dev/#lens"><img src="assets/lens/molten-arches.webp" width="24.2%" alt="Molten Arches — Dhaka" /></a>
-  <a href="https://saqin.is-a.dev/#lens"><img src="assets/lens/phosphor-shoreline.webp" width="24.2%" alt="Phosphor Shoreline — Dhaka" /></a>
-  <a href="https://saqin.is-a.dev/#lens"><img src="assets/lens/steel-horizon.webp" width="24.2%" alt="Steel Horizon — Dhaka" /></a>
-  <a href="https://saqin.is-a.dev/#lens"><img src="assets/lens/cathedral-of-roots.webp" width="24.2%" alt="Cathedral of Roots — Dhaka" /></a>
+  <a href="https://saqin.is-a.dev/#lens"><img src="assets/lens/molten-arches.webp" width="24.2%" alt="Molten Arches, Dhaka" /></a>
+  <a href="https://saqin.is-a.dev/#lens"><img src="assets/lens/phosphor-shoreline.webp" width="24.2%" alt="Phosphor Shoreline, Dhaka" /></a>
+  <a href="https://saqin.is-a.dev/#lens"><img src="assets/lens/steel-horizon.webp" width="24.2%" alt="Steel Horizon, Dhaka" /></a>
+  <a href="https://saqin.is-a.dev/#lens"><img src="assets/lens/cathedral-of-roots.webp" width="24.2%" alt="Cathedral of Roots, Dhaka" /></a>
 </p>
 
 <p align="center">
